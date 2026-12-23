@@ -1,0 +1,6 @@
+{
+  "name": "Black Screen",
+  "description": "A pure, full-viewport black screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
